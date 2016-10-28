@@ -26,3 +26,11 @@
 * download: 5
 * view: 7
 * anonymous: 15
+
+| 권한      | 코드 |
+|----------:|:---|
+| admin     | 1  |
+| write     | 3  |
+| download  | 5  |
+| view      | 7  |
+| anonymous | 15 |
