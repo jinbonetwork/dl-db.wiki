@@ -13,7 +13,6 @@
 * /user/bookmark
 * /user/history
 * /user/documents
-* /user/
 
 ### API
 * api/role 현재 페이지의 권한 코드 목록을 가져온다
