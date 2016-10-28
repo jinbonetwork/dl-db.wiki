@@ -16,7 +16,7 @@
 * /user/
 
 ## API
-* api/role 현재 페이지의 권한 목록을 가져온다
+* api/role 현재 페이지의 권한 코드 목록을 가져온다
 * api/history/add 이용자의 활동 내역을 추가한다
 * api/member?name= 이름에 따른 이용자 검색 결과를 가져온다
 
