@@ -20,13 +20,7 @@
 * api/history/add 이용자의 활동 내역을 추가한다
 * api/member?name= 이름에 따른 이용자 검색 결과를 가져온다
 
-## 권한 코드
-* admin: 1
-* write: 3
-* download: 5
-* view: 7
-* anonymous: 15
-
+## 권한 코드 목록
 | 권한      | 코드 |
 |:----------|:---|
 | admin     | 1  |
