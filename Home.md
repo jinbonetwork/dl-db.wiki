@@ -5,9 +5,9 @@
 ### 가능한 주소
 * /home
 * /search?q=
-* /article/:id
-* /article/:id/edit
-* /article/new
+* /document/:id
+* /document/:id/edit
+* /document/new
 * /user
 * /user/profile
 * /user/bookmark
