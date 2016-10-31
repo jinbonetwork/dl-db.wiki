@@ -6,7 +6,7 @@
 * /home
 * /search?q=
 * /document/:id
-* /document/edit/:id
+* /document/:id/edit
 * /document/new
 * /user
 * /user/profile
