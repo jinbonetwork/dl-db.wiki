@@ -28,3 +28,6 @@
 | download  | 5  |
 | view      | 7  |
 | anonymous | 15 |
+
+### 메모
+* field에 추가한 항목: show_if_field, show_if_term
