@@ -30,4 +30,4 @@
 | anonymous | 15 |
 
 ### 메모
-* field에 추가한 항목: show_if_field, show_if_term
+* field에 추가한 항목: show_if_field, show_if_term, max_length
