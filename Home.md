@@ -30,5 +30,5 @@
 | anonymous | 15 |
 
 ### 메모
-* field에 추가한 항목: show_if_field, show_if_term
+* field에 추가한 항목: show_if_term
 * type이 textarea일 때는, form에 최대 글자수를 기입.
