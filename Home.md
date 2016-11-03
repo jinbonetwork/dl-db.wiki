@@ -15,8 +15,8 @@
 * /user/documents
 
 ### API
+* api/
 * api/fields
-* api/role
 * api/history/add 이용자의 검색기록을 추가한다
 * api/member?name= 이름에 따른 이용자 검색 결과를 가져온다
 
