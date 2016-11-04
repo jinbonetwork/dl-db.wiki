@@ -38,9 +38,9 @@
 
 * 추가할 테이블: searchable_field
 
-|group_field  | key_field | api    |
-|-------------|-----------|--------|
-|12           | 13        | member |
+|group_field  | api          |
+|-------------|--------------|
+|12           | member?name= |
 
 * 필드의 type이 textarea일 때는, form에 최대 글자수를 기입. 숫자가 아니라 textarea라면 최대 글자수가 없는 것으로.
 * name이 '이름'인 필드는 type을 text가 아니라 search로 수정.
