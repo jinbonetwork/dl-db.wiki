@@ -45,3 +45,4 @@ dldb_options
 | name | value |
 |------|--------|
 | search | a:2:{s:5:"field";i:13;s:3:"api";s:12:"member?name=";} |
+| action_show | a:2:{s:4:"term";i:1;s:5:"field";i:2;}
