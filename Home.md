@@ -42,6 +42,6 @@
 |-------------|--------------|
 |12           | member?name= |
 
-* 필드의 type이 textarea일 때는, form에 최대 글자수를 기입. 숫자가 아니라 textarea라면 최대 글자수가 없는 것으로.
-* name이 '이름'인 필드는 type을 text가 아니라 search로 수정.
-* field의 type에 select_multiple을 추가. name이 '위원회'인 필드의 type을 select_multiple로 수정.
+* subject가 '주요내용'인 필드의 type을 textarea가 아니라 200으로 수정.
+* subject가 '이름'인 필드의 type을 text가 아니라 search로 수정.
+* subject가 '위원회'인 필드의 type을 select_multiple로 수정.
