@@ -40,10 +40,9 @@
 |1     | 2      |
 
 #### 변경사항
-| dldb_fields |
-| subject | form |
-|-----|----|
-|sdfsdf|sdfsdf|
+| table | column | 이전 | 이후 |
+|-------|--------|------|-----|
+|sdfsdf|sdfsdf|ㄴㅇㄹㄴㅇㄹ|ㅇㄴㄹㄴㅇㄹ|
  
 * subject가 '주요내용'인 필드의 type을 textarea에서 200으로 수정.
 * subject가 '이름'인 필드의 type을 text에서 search로 수정.
