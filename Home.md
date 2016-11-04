@@ -30,5 +30,8 @@
 | anonymous | 15 |
 
 ### 메모
-* field에 추가한 항목: show_if_term
+* 추가할 테이블: show
+|tid|fid|
+|---|---|
+|1  | 2 | 
 * type이 textarea일 때는, form에 최대 글자수를 기입.
