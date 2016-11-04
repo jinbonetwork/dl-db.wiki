@@ -40,7 +40,8 @@
 |             | 위원회 | form| select | select_multiple |
 |             | 이름 | form| text | search |
 #### 추가
-| table| column | 값   |
-|------|--------|------|
-| dldb_options | 주요내용 | form | textarea | 200 |
+dldb_options
 
+| name | value |
+|------|--------|
+| search | a:2:{s:5:"field";i:13;s:3:"api";s:12:"member?name=";} |
