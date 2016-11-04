@@ -39,6 +39,12 @@
 |:-----|:-------|
 |1     | 2      |
 
+#### 변경사항
+| dldb_fields |
+| subject | form |
+|-----|----|
+|sdfsdf|sdfsdf|
+ 
 * subject가 '주요내용'인 필드의 type을 textarea에서 200으로 수정.
 * subject가 '이름'인 필드의 type을 text에서 search로 수정.
 * subject가 '위원회'인 필드의 type을 select에서 select_multiple로 수정.
