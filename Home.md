@@ -33,16 +33,14 @@
 | anonymous | 15 |
 
 ### 메모
-* 추가할 테이블: action_show_field
-
-|term  | field  |
-|:-----|:-------|
-|1     | 2      |
-
-#### 변경사항
+#### 변경
 | table| row | column | 이전 | 이후 |
 |------|-----|--------|------|-----|
 | dldb_fields | 주요내용 | form | textarea | 200 |
 |             | 위원회 | form| select | select_multiple |
-|             | 담당자/작성자 | form | fieldset | fieldset_searchable |
-|             | 이름 | form| text | member?name= |
+|             | 이름 | form| text | search |
+#### 추가
+| table| column | 값   |
+|------|--------|------|
+| dldb_options | 주요내용 | form | textarea | 200 |
+
