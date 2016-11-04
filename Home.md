@@ -40,12 +40,9 @@
 |1     | 2      |
 
 #### 변경사항
-| table | column | 이전 | 이후 |
-|-------|--------|------|-----|
-|dldb_fields|sdfsf|ㄴㅇㄹㄴㅇㄹ|ㅇㄴㄹㄴㅇㄹ|
-|           |sdfsf|ㄴㅇㄹㄴㅇㄹ|ㅇㄴㄹㄴㅇㄹ|
- 
-* subject가 '주요내용'인 필드의 type을 textarea에서 200으로 수정.
-* subject가 '이름'인 필드의 type을 text에서 search로 수정.
-* subject가 '위원회'인 필드의 type을 select에서 select_multiple로 수정.
-* sujbect가 '담당자/작성자'인 필드의 type을 fieldset에서 fieldset_searchable로 수정.
+| table| row | column | 이전 | 이후 |
+|------|-----|--------|------|-----|
+| dldb_fields | 주요내용 | form | textarea | 200 |
+|             | 위원회 | form| select | select_multiple |
+|             | 담당자/작성자 | form | fieldset | fieldset_searchable |
+|             | 이름 | form| text | member?name= |
