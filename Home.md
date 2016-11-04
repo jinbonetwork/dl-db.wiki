@@ -30,7 +30,7 @@
 | anonymous | 15 |
 
 ### 메모
-* 추가할 테이블: show
+* 추가할 테이블: action_show_field
 
 |term  | field  |
 |:-----|:-------|
@@ -42,5 +42,6 @@
 |-------------|-----------|--------|
 |12           | 13        | member |
 
-* field의 type이 'textarea'일 때는, form에 최대 글자수를 기입. 숫자가 아니라 'textarea'라면 최대 글자수가 없는 것으로.
-* name이 '이름'인 field는 type을 text가 아니라 search로 수정. 
+* 필드의 type이 textarea일 때는, form에 최대 글자수를 기입. 숫자가 아니라 textarea라면 최대 글자수가 없는 것으로.
+* name이 '이름'인 필드는 type을 text가 아니라 search로 수정.
+* field의 type에 select_multiple을 추가. name이 '위원회'인 필드의 type을 select_multiple로 수정.
