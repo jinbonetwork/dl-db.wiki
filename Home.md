@@ -39,12 +39,7 @@
 |:-----|:-------|
 |1     | 2      |
 
-* 추가할 테이블: searchable_field
-
-|group_field  | api          |
-|-------------|--------------|
-|12           | member?name= |
-
-* subject가 '주요내용'인 필드의 type을 textarea가 아니라 200으로 수정.
-* subject가 '이름'인 필드의 type을 text가 아니라 search로 수정.
-* subject가 '위원회'인 필드의 type을 select가 아니라 select_multiple로 수정.
+* subject가 '주요내용'인 필드의 type을 textarea에서 200으로 수정.
+* subject가 '이름'인 필드의 type을 text에서 search로 수정.
+* subject가 '위원회'인 필드의 type을 select에서 select_multiple로 수정.
+* sujbect가 '담당자/작성자'인 필드의 type을 fieldset에서 fieldset_searchable로 수정.
