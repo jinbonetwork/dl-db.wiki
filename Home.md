@@ -43,6 +43,6 @@
 dldb_options
 
 | name | value(JSON으로 표현) |
-|------|--------|------|
-| search_in_docform | |{"field": 13, "api": "member?name=", "results": {"name": 13, "class": 14, "email": 15, "phone": 16}}|
+|------|--------|
+| search_in_docform | {"field": 13, "api": "member?name=", "results": {"name": 13, "class": 14, "email": 15, "phone": 16}}|
 | action_show | {"term": 1, "field": 2} |
