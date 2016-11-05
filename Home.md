@@ -42,7 +42,7 @@
 #### 추가
 dldb_options
 
-| name | value |
-|------|--------|
-| search | a:2:{s:5:"field";i:13;s:3:"api";s:12:"member?name=";} |
-| action_show | a:2:{s:4:"term";i:1;s:5:"field";i:2;}
+| name | value(JSON으로 표현) |
+|------|--------|------|
+| search_in_docform | |{"field": 13, "api": "member?name=", "results": {"name": 13, "class": 14, "email": 15, "phone": 16}}|
+| action_show | {"term": 1, "field": 2} |
