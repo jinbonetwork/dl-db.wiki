@@ -37,7 +37,7 @@
 | table| row | column | 이전 | 이후 |
 |------|-----|--------|------|-----|
 | dldb_fields | 주요내용 | form | textarea | 200 |
-|             | 위원회 | form| select | select_multiple |
+|             | 위원회 | multiple| 0 | 1 |
 |             | 이름 | form| text | search |
 #### 추가
 dldb_options
