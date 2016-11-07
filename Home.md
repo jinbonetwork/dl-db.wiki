@@ -32,6 +32,8 @@
 | view      | 7  |
 | anonymous | 15 |
 
+### 문서를 저장한 후 반환되는 코드
+
 ### 메모
 #### 변경
 | table| row | column | 이전 | 이후 |
@@ -46,3 +48,6 @@ dldb_options
 |------|--------|
 | search_in_docform | {"field": 13, "api": "member?name=", "resultmap": {"fname": ["name", "class", "email", "phone"], "fid": [13, 14, 15, 16]}|
 | action_show | {"term": 1, "field": 2} |
+
+#### path의 추가
+/framework/classes/Model/URIHandler.class.php(66): if( in_array($uri['fragment'][0], array( 'user', 'document', 'error' )
