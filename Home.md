@@ -26,7 +26,7 @@
 | api/             | 이용자 정보를 가져온다 |
 | api/fields       | DB의 field와 taxonomy_terms를 가져온다 |
 | api/history/add  | 이용자의 검색기록을 추가한다 |
-| api/member?name= | 이름에 따른 이용자 검색 결과를 가져온다 |
+| api/members?q= | 이름에 따른 이용자 검색 결과를 가져온다 |
 | api/document/save?mode=add| 새 문서를 저장한다 |
 | api/document/save?mode=modify| 문서를 수정한다 |
 | api/document/save?mode=delete| 문서를 삭제한다 |
