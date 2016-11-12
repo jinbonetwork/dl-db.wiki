@@ -62,8 +62,8 @@
 | -4 | 제목을 입력하세요 | - | - |
 
 ### 메모
-#### multitple이 적용되지 않는 것
-* parent가 0아 아닐 때
+#### multitple이 적용되지 않을 경우
+* parent가 0이 아닐 때
 * form이 search나 fieldset일 때
 
 #### DB 변경
