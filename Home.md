@@ -62,13 +62,17 @@
 | -4 | 제목을 입력하세요 | - | - |
 
 ### 메모
-#### 변경
+#### multitple이 적용되지 않는 것
+* parent가 0아 아닐 때
+* form이 search나 fieldset일 때
+
+#### DB 변경
 | table| row | column | 이전 | 이후 |
 |------|-----|--------|------|-----|
 | dldb_fields | 주요내용 | 제거 |
 |             | 위원회 | multiple| 0 | 1 |
 |             | 이름 | form| text | search |
-#### 추가
+#### Table 추가
 dldb_options
 
 | name | value(JSON으로 표현) |
