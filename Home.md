@@ -82,3 +82,8 @@ dldb_options
 
 #### path의 추가
 /framework/classes/Model/URIHandler.class.php(66): if( in_array($uri['fragment'][0], array( 'user', 'document', 'error' )
+
+#### 나중에 할 일
+* display_form: 문서를 읽을 때 보이는 방식에 대한 설정
+* display_position: 문서를 읽을 때 그 요소가 위치하는 곳. 예) header, content, footer
+* multiple=1일 때 보이는 방식에 대한 설정
