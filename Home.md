@@ -30,6 +30,14 @@
 | api/document/save?mode=add| 새 문서를 저장한다 |
 | api/document/save?mode=modify| 문서를 수정한다 |
 | api/document/save?mode=delete| 문서를 삭제한다 |
+| api/user/profile | 이용자 프로필을 가져온다 |
+| api/user/bookmark | 이용자의 북마크를 가져온다 |
+| api/user/bookmark?mode=adde&did= | 이용자의 북마크에 did 값의 문서를 추가한다 |
+| api/user/bookmark?mode=delete&bid= | 이용자의 북마크 중 bid 값의 북마크를 지운다 |
+| api/user/history | 이용자의 검색목록을 가져온다 |
+| api/user/history?mode=delete&hid= | 검색목록을 지운다 |
+| api/user/documents | 내가 작성한 문서 목록을 가져온다 |
+| api/user/documents?id= | 내가 작성한 문서 한개를 가져온다 |
 
 ### 권한 코드 목록
 | 권한      | 코드 |
