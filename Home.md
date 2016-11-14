@@ -26,7 +26,8 @@
 | api/             | 이용자 정보를 가져온다 |
 | api/fields       | DB의 field와 taxonomy_terms를 가져온다 |
 | api/history/add  | 이용자의 검색기록을 추가한다 |
-| api/members?q= | 이름에 따른 이용자 검색 결과를 가져온다 |
+| api/members?q=[keyword] | 이름에 따른 이용자 검색 결과를 가져온다 |
+| api/document?id=[did]| 문서 하나를 가져온다 |
 | api/document/save?mode=add| 새 문서를 저장한다 |
 | api/document/save?mode=modify| 문서를 수정한다 |
 | api/document/save?mode=delete| 문서를 삭제한다 |
@@ -62,23 +63,5 @@
 | -4 | 제목을 입력하세요 | - | - |
 
 ### 메모
-#### multitple이 적용되지 않을 경우
-* parent가 0이 아닐 때
-* form이 search나 fieldset일 때
-
-#### DB 변경
-| table| row | column | 이전 | 이후 |
-|------|-----|--------|------|-----|
-| dldb_fields | 주요내용 | 제거 |
-|             | 위원회 | multiple| 0 | 1 |
-|             | 이름 | form| text | search |
-#### Table 추가
-dldb_options
-
-| name | value(JSON으로 표현) |
-|------|--------|
-| search_in_docform | {"field": 13, "api": "member?name=", "resultmap": {"fname": ["name", "class", "email", "phone"], "fid": [13, 14, 15, 16]}|
-| action_show | {"term": 1, "field": 2} |
-
 #### path의 추가
 /framework/classes/Model/URIHandler.class.php(66): if( in_array($uri['fragment'][0], array( 'user', 'document', 'error' )
