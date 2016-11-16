@@ -31,6 +31,8 @@
 | api/document/save?mode=add| 새 문서를 저장한다 |
 | api/document/save?mode=modify| 문서를 수정한다 |
 | api/document/save?mode=delete| 문서를 삭제한다 |
+| api/document/text?id=[did]| parsing된 text 가져오기 |
+| api/document/text?mode=modify&id=[did]| parsing된 text 수정하기 |
 | api/user/profile | 이용자 프로필을 가져온다 |
 | api/user/bookmark | 이용자의 북마크를 가져온다 |
 | api/user/bookmark?mode=adde&did= | 이용자의 북마크에 did 값의 문서를 추가한다 |
