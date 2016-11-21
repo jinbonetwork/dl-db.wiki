@@ -43,13 +43,13 @@
 | api/user/documents?id= | 내가 작성한 문서 한개를 가져온다 |
 
 ### 권한 코드 목록
-| 권한      | 코드 |
-|:----------|:---|
-| admin     | 1  |
-| write     | 3  |
-| download  | 5  |
-| view      | 7  |
-| anonymous | 15 |
+| 권한      | 코드 | 비고 |
+|:----------|:---|:-----|
+| admin     | 1  | 모든 권한 |
+| write     | 3  | 자료입력, 자료수정 |
+| download  | 5  | 첨부문서 다운로드 |
+| view      | 7  | 자료검색, 자료열람 |
+| anonymous | 15 | 권한이 없음 |
 
 ### 문서를 저장한 후 반환되는 정보
 | error     | message | did | document |
