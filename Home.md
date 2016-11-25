@@ -41,6 +41,7 @@
 | api/user/history?mode=delete&hid= | 검색목록을 지운다 |
 | api/user/documents | 내가 작성한 문서 목록을 가져온다 |
 | api/user/documents?id= | 내가 작성한 문서 한개를 가져온다 |
+| api/search?[query] | 검색, query의 예: q=[키워드를 인코딩한 값]&f1={1,2}&ps=1985.01&pe=2016.12 |
 
 ### 권한 코드 목록
 | 권한      | 코드 | 비고 |
