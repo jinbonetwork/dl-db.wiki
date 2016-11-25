@@ -41,7 +41,14 @@
 | api/user/history?mode=delete&hid= | 검색목록을 지운다 |
 | api/user/documents | 내가 작성한 문서 목록을 가져온다 |
 | api/user/documents?id= | 내가 작성한 문서 한개를 가져온다 |
-| api/search?[query] | 검색, query의 예: q=[검색어를 인코딩한 값]&f1={1,2}&ps=1985.01&pe=2016.12 |
+| api/search?[query] | 검색, query에 대해서는 아래를 참고한다 |
+
+### 검색 쿼리
+| 파라미터   | 설명 |
+|:----------|:------|
+| q | 검색어를 url encoding한 값 |
+| f1 | '자료종류'의 배열. 예) f1={1,2} |
+| f10 | 검색기간을 url encoding한 값. 두 번째 값이 없으면 '-'없이. 첫 번째 값이 없으면 '-'를 붙인다. 예) f10=1985.01-2016.12 |
 
 ### 권한 코드 목록
 | 권한      | 코드 | 비고 |
