@@ -35,7 +35,7 @@
 | api/document/text?mode=modify&id=[did]&fid=[fid]| parsing된 text 수정하기 |
 | api/user/profile | 이용자 프로필을 가져온다 |
 | api/user/bookmark | 이용자의 북마크를 가져온다 |
-| api/user/bookmark?mode=adde&did= | 이용자의 북마크에 did 값의 문서를 추가한다 |
+| api/user/bookmark?mode=add&did= | 이용자의 북마크에 did 값의 문서를 추가한다 |
 | api/user/bookmark?mode=delete&bid= | 이용자의 북마크 중 bid 값의 북마크를 지운다 |
 | api/user/history | 이용자의 검색목록을 가져온다 |
 | api/user/history?mode=delete&hid= | 검색목록을 지운다 |
