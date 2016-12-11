@@ -4,13 +4,19 @@
 
 ![시스템 구성도](https://github.com/jinbonetwork/dl-db/blob/master/doc/images/system_diagram.jpg?raw=true)
 
-## React
-이 프로젝트는 React 기반으로 구축된 검색플랫폼으로 향후 지속가능성과 발전가능성 그리고 확장성을 담보합니다.React는 페이스북에서 만든 차세대 Javascript framework로, 현재 AngularJS와 함께 웹트랜드를 이끌고 있는 javascript framework 입니다. React가 가장 주목받는 이유는 React Native라는 >모바일앱용 개발프레임워크입니다. 즉 웹기술로 모바일앱으로 만들 수 있다는 뜻이며, 향후 모>바일 App을 제작할 시, 현재 개발된 웹코드를 고스란히 활용하여 쉽게 만들수 있습니다.
+## 인증시스템
 
-## ElasticSearch
+## React
+이 프로젝트는 React 기반으로 구축된 검색플랫폼으로 향후 지속가능성과 발전가능성 그리고 확장성을 담보합니다.React는 페이스북에서 만든 차세대 Javascript framework로, 현재 AngularJS와 함께 웹트랜드를 이끌고 있는 javascript framework 입니다. React가 가장 주목받는 이유는 React Native라는 모바일앱용 개발프레임워크입니다. 즉 웹기술로 모바일앱으로 만들 수 있다는 뜻이며, 향후 모바일 App을 제작할 시, 현재 개발된 웹코드를 고스란히 활용하여 제작 할 수 있습니다.
+
+## 검색엔진
 ElasticSearch는 가장 널리 사용되는 오픈소스 검색엔진 중 하나입니다. ElasticSearch의 가장 큰 장점은 분산형 환경에서 드러납니다. 지금은 소규모로 시작하지만 향후 서비스가 커졌을 때, 대용량 쿼리를 충분히 감당할 수 있는 솔류션 중 하나로 확장성을 가집니다.
 
 하지만 ElasticSearch이 다른 오픈소스 검색엔진에 비해 갖는 장점은 동시성과, log 분석 같은 time-series data 대시보드 만들기 편하다는 점입니다. 보통의 검색엔진은 주기적으로 데이터를 크롤링하는데 반하여, 자료입력과 동시에 indexing을 할 수 있는 api를 제공하여 자료입력과 검색서비스와의 시차가 없습니다. 그리고 각종 통계자료를 만들어 데이터를 분석하거나 통계를 낼 수 있습니다. 가장 많이 검색된 쿼리나 문서등을 비쥬얼하게 보여주기 때문에, 사용자들의 요구사항을 분석할 수 있습니다. 대쉬보드의 예: https://www.elastic.co/kr/products/kibana
+
+이 프로젝트는 ElasticSearch에 의존성을 갖지 않습니다. MySQL 데이터베이스를 검색엔진으로 사용할 수도 있으며 Solr 또는 Sphinx 같은 다른 검색엔진을 사용할 수 도 있도록 개방적으로 설계되어 있습니다. 민변 디지털도서관 사업과 유사한 서비스를 기획하는 단체에게 이 프로젝트를 소개하여 다양한 용도로 활용될 수도 있습니다.
+
+### 한글 형태소 분석.
 
 ## Parser
 첨부파일 검색을 위해 PDFParser 같은 text 추출기 라이브러리를 사용합니다. 하지만 여기에 많
